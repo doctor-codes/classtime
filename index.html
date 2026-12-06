@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Phase 3 Part 2 – Class Schedule</title>
+<link rel="stylesheet" href="style.css"></head><body><main>
+<h1>📅 Class Schedule</h1>
+<div class="sub">Phase 3 Part 2 MBBS · SCMCH&amp;RI</div>
+<div id="l"></div>
+</main>
+<script src="months.js"></script>
+<script>
+const n=new Date(),k=n.getFullYear()+"/"+["jan","feb","mar","apr","may","jun","jul","aug","sep","oct","nov","dec"][n.getMonth()];
+if(!location.search&&MONTHS.some(m=>m.path==k))location.replace(k+"/");
+document.getElementById("l").innerHTML=MONTHS.slice().reverse().map(m=>`<a class="c" href="${m.path}/">${m.title}</a>`).join("");
+</script></body></html>
